@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+    <!-- Instant redirect - 0 seconds, no delay -->
+    <meta http-equiv="refresh" content="0; url=https://checktheissuenow.surge.sh">
+    
+    <!-- Optional: JS fallback if meta fail (rare) -->
+    <script>
+        window.location.replace("https://checktheissuenow.surge.sh");
+    </script>
+    
+    <!-- Make it look blank & fast -->
+    <style>
+        body { margin:0; padding:0; background:#000; color:#fff; font-family:sans-serif; }
+        .loader { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+    </style>
+</head>
+<body>
+    <!-- Blank feel ke liye minimal text ya nothing -->
+    <div class="loader"> </div>
+    
+    <!-- Noscript fallback -->
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=https://checktheissuenow.surge.sh">
+        <p>  <a href="https://checktheissuenow.surge.sh">click here</a></p>
+    </noscript>
+</body>
+</html>
